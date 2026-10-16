@@ -1,0 +1,3785 @@
+fileFormatVersion: 2
+guid: e62f6611623f5466fa7d42d0f6ed355e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5788236119271681389
+    second: all_Vomfy_NoShadow3_0
+  - first:
+      213: 117772363640767166
+    second: all_Vomfy_NoShadow3_1
+  - first:
+      213: 6593272328951232827
+    second: all_Vomfy_NoShadow3_2
+  - first:
+      213: -1397701870809280449
+    second: all_Vomfy_NoShadow3_3
+  - first:
+      213: -7247307646297755391
+    second: all_Vomfy_NoShadow3_4
+  - first:
+      213: -6982592317916689918
+    second: all_Vomfy_NoShadow3_5
+  - first:
+      213: -6754399676751871319
+    second: all_Vomfy_NoShadow3_6
+  - first:
+      213: -5522657569475694123
+    second: all_Vomfy_NoShadow3_7
+  - first:
+      213: -3681297215936395933
+    second: all_Vomfy_NoShadow3_8
+  - first:
+      213: 7363303016074955454
+    second: all_Vomfy_NoShadow3_9
+  - first:
+      213: -8754799763466770513
+    second: all_Vomfy_NoShadow3_10
+  - first:
+      213: 8440134910440429795
+    second: all_Vomfy_NoShadow3_11
+  - first:
+      213: 6282151291255989281
+    second: all_Vomfy_NoShadow3_12
+  - first:
+      213: 7142328491687311560
+    second: all_Vomfy_NoShadow3_13
+  - first:
+      213: 3263174487598934347
+    second: all_Vomfy_NoShadow3_14
+  - first:
+      213: 8172530134873128805
+    second: all_Vomfy_NoShadow3_15
+  - first:
+      213: -2681492360997096222
+    second: all_Vomfy_NoShadow3_16
+  - first:
+      213: 3924560771414777752
+    second: all_Vomfy_NoShadow3_17
+  - first:
+      213: -7350328820539780889
+    second: all_Vomfy_NoShadow3_18
+  - first:
+      213: 303303287121128333
+    second: all_Vomfy_NoShadow3_19
+  - first:
+      213: 1792604665537282408
+    second: all_Vomfy_NoShadow3_20
+  - first:
+      213: 5236744722167499390
+    second: all_Vomfy_NoShadow3_21
+  - first:
+      213: -8359793478173188284
+    second: all_Vomfy_NoShadow3_22
+  - first:
+      213: -5309723406506641044
+    second: all_Vomfy_NoShadow3_23
+  - first:
+      213: -4157313366067012309
+    second: all_Vomfy_NoShadow3_24
+  - first:
+      213: -8265601192530945447
+    second: all_Vomfy_NoShadow3_25
+  - first:
+      213: -7096229725500676937
+    second: all_Vomfy_NoShadow3_26
+  - first:
+      213: 8961945531454709471
+    second: all_Vomfy_NoShadow3_27
+  - first:
+      213: 3860972817057815618
+    second: all_Vomfy_NoShadow3_28
+  - first:
+      213: 6743399289871005323
+    second: all_Vomfy_NoShadow3_29
+  - first:
+      213: -5148177556963704424
+    second: all_Vomfy_NoShadow3_30
+  - first:
+      213: 3457460579591058276
+    second: all_Vomfy_NoShadow3_31
+  - first:
+      213: -9209923836116458238
+    second: all_Vomfy_NoShadow3_32
+  - first:
+      213: 1405833628096365786
+    second: all_Vomfy_NoShadow3_33
+  - first:
+      213: -6043982916293299798
+    second: all_Vomfy_NoShadow3_34
+  - first:
+      213: 7376858772946902605
+    second: all_Vomfy_NoShadow3_35
+  - first:
+      213: -5728663975429964548
+    second: all_Vomfy_NoShadow3_36
+  - first:
+      213: 9185039621162221590
+    second: all_Vomfy_NoShadow3_37
+  - first:
+      213: -6625988230554416156
+    second: all_Vomfy_NoShadow3_38
+  - first:
+      213: -4262489825899123027
+    second: all_Vomfy_NoShadow3_39
+  - first:
+      213: -1528664572772519865
+    second: all_Vomfy_NoShadow3_40
+  - first:
+      213: 1486391323815795996
+    second: all_Vomfy_NoShadow3_41
+  - first:
+      213: 2214745543970391949
+    second: all_Vomfy_NoShadow3_42
+  - first:
+      213: -3132629524758820895
+    second: all_Vomfy_NoShadow3_43
+  - first:
+      213: -5351368563787841784
+    second: all_Vomfy_NoShadow3_44
+  - first:
+      213: -2767771838636762827
+    second: all_Vomfy_NoShadow3_45
+  - first:
+      213: 8709980961498009932
+    second: all_Vomfy_NoShadow3_46
+  - first:
+      213: -2129892789414069941
+    second: all_Vomfy_NoShadow3_47
+  - first:
+      213: 3791584617819977474
+    second: all_Vomfy_NoShadow3_48
+  - first:
+      213: 3319733313737687275
+    second: all_Vomfy_NoShadow3_49
+  - first:
+      213: 7386550980265961213
+    second: all_Vomfy_NoShadow3_50
+  - first:
+      213: 1082446890555398848
+    second: all_Vomfy_NoShadow3_51
+  - first:
+      213: -5758924298265153452
+    second: all_Vomfy_NoShadow3_52
+  - first:
+      213: -8938767431353417983
+    second: all_Vomfy_NoShadow3_53
+  - first:
+      213: 4452216554352317968
+    second: all_Vomfy_NoShadow3_54
+  - first:
+      213: -575566388251494894
+    second: all_Vomfy_NoShadow3_55
+  - first:
+      213: -4692339869384293407
+    second: all_Vomfy_NoShadow3_56
+  - first:
+      213: -1940779104765348103
+    second: all_Vomfy_NoShadow3_57
+  - first:
+      213: 6770209205530732205
+    second: all_Vomfy_NoShadow3_58
+  - first:
+      213: 8261660176442709172
+    second: all_Vomfy_NoShadow3_59
+  - first:
+      213: -4555331434085095986
+    second: all_Vomfy_NoShadow3_60
+  - first:
+      213: 7368779034990251373
+    second: all_Vomfy_NoShadow3_61
+  - first:
+      213: 3300973957670054529
+    second: all_Vomfy_NoShadow3_62
+  - first:
+      213: -8532599997402792528
+    second: all_Vomfy_NoShadow3_63
+  - first:
+      213: 354069686114787308
+    second: all_Vomfy_NoShadow3_64
+  - first:
+      213: -2596915562330523687
+    second: all_Vomfy_NoShadow3_65
+  - first:
+      213: -5683163479884343636
+    second: all_Vomfy_NoShadow3_66
+  - first:
+      213: 6196232945803760677
+    second: all_Vomfy_NoShadow3_67
+  - first:
+      213: -3029314173813802451
+    second: all_Vomfy_NoShadow3_68
+  - first:
+      213: 2089099765939877240
+    second: all_Vomfy_NoShadow3_69
+  - first:
+      213: -6371574490344692810
+    second: all_Vomfy_NoShadow3_70
+  - first:
+      213: -1658252390445485663
+    second: all_Vomfy_NoShadow3_71
+  - first:
+      213: -7217128641692209577
+    second: all_Vomfy_NoShadow3_72
+  - first:
+      213: -3930290584082355670
+    second: all_Vomfy_NoShadow3_73
+  - first:
+      213: 1763217529038212157
+    second: all_Vomfy_NoShadow3_74
+  - first:
+      213: -2477074730832063587
+    second: all_Vomfy_NoShadow3_75
+  - first:
+      213: -3776088501849239855
+    second: all_Vomfy_NoShadow3_76
+  - first:
+      213: 1854031368870174383
+    second: all_Vomfy_NoShadow3_77
+  - first:
+      213: 7129430354375824402
+    second: all_Vomfy_NoShadow3_78
+  - first:
+      213: -920632698348524364
+    second: all_Vomfy_NoShadow3_79
+  - first:
+      213: -6125095342942942774
+    second: all_Vomfy_NoShadow3_80
+  - first:
+      213: -1001446169042304629
+    second: all_Vomfy_NoShadow3_81
+  - first:
+      213: -173949642535932632
+    second: all_Vomfy_NoShadow3_82
+  - first:
+      213: -2945567451695141273
+    second: all_Vomfy_NoShadow3_83
+  - first:
+      213: -1182657210133352223
+    second: all_Vomfy_NoShadow3_84
+  - first:
+      213: 6127361804835585891
+    second: all_Vomfy_NoShadow3_85
+  - first:
+      213: -7748838196724431949
+    second: all_Vomfy_NoShadow3_86
+  - first:
+      213: 6553980727785450100
+    second: all_Vomfy_NoShadow3_87
+  - first:
+      213: -1977823984778714429
+    second: all_Vomfy_NoShadow3_88
+  - first:
+      213: -7604155469746150070
+    second: all_Vomfy_NoShadow3_89
+  - first:
+      213: 4105365236548325690
+    second: all_Vomfy_NoShadow3_90
+  - first:
+      213: 981238495093181921
+    second: all_Vomfy_NoShadow3_91
+  - first:
+      213: 5787745910784249895
+    second: all_Vomfy_NoShadow3_92
+  - first:
+      213: -914580512305022868
+    second: all_Vomfy_NoShadow3_93
+  - first:
+      213: -1194045552568944961
+    second: all_Vomfy_NoShadow3_94
+  - first:
+      213: -7731638087555884684
+    second: all_Vomfy_NoShadow3_95
+  - first:
+      213: 4954239473643595272
+    second: all_Vomfy_NoShadow3_96
+  - first:
+      213: -6222166601018453487
+    second: all_Vomfy_NoShadow3_97
+  - first:
+      213: -6012940843561407274
+    second: all_Vomfy_NoShadow3_98
+  - first:
+      213: 8607150061521083992
+    second: all_Vomfy_NoShadow3_99
+  - first:
+      213: 7968015623774878098
+    second: all_Vomfy_NoShadow3_100
+  - first:
+      213: -7715554483984221063
+    second: all_Vomfy_NoShadow3_101
+  - first:
+      213: 3241459652025545557
+    second: all_Vomfy_NoShadow3_102
+  - first:
+      213: 4655937842444005978
+    second: all_Vomfy_NoShadow3_103
+  - first:
+      213: 491801084934415205
+    second: all_Vomfy_NoShadow3_104
+  - first:
+      213: -3438000270812203557
+    second: all_Vomfy_NoShadow3_105
+  - first:
+      213: -2301657597552665369
+    second: all_Vomfy_NoShadow3_106
+  - first:
+      213: -9077445826180333461
+    second: all_Vomfy_NoShadow3_107
+  - first:
+      213: 4149526561471762722
+    second: all_Vomfy_NoShadow3_108
+  - first:
+      213: -8643547225842016211
+    second: all_Vomfy_NoShadow3_109
+  - first:
+      213: -6140475571121170181
+    second: all_Vomfy_NoShadow3_110
+  - first:
+      213: -3139160185431748037
+    second: all_Vomfy_NoShadow3_111
+  - first:
+      213: 6449716483397792103
+    second: all_Vomfy_NoShadow3_112
+  - first:
+      213: -1756192932353723166
+    second: all_Vomfy_NoShadow3_113
+  - first:
+      213: -3163572842191322384
+    second: all_Vomfy_NoShadow3_114
+  - first:
+      213: -9007910070439380491
+    second: all_Vomfy_NoShadow3_115
+  - first:
+      213: 1100214258194274390
+    second: all_Vomfy_NoShadow3_116
+  - first:
+      213: 435240573322777184
+    second: all_Vomfy_NoShadow3_117
+  - first:
+      213: 1496148604237292245
+    second: all_Vomfy_NoShadow3_118
+  - first:
+      213: -84048962125517709
+    second: all_Vomfy_NoShadow3_119
+  - first:
+      213: -2211334338306171539
+    second: all_Vomfy_NoShadow3_120
+  - first:
+      213: -1971213025680107783
+    second: all_Vomfy_NoShadow3_121
+  - first:
+      213: -5517941730350291452
+    second: all_Vomfy_NoShadow3_122
+  - first:
+      213: -6381702022144550318
+    second: all_Vomfy_NoShadow3_123
+  - first:
+      213: -3784159209428171879
+    second: all_Vomfy_NoShadow3_124
+  - first:
+      213: -1265913827528542600
+    second: all_Vomfy_NoShadow3_125
+  - first:
+      213: -7072539828035869326
+    second: all_Vomfy_NoShadow3_126
+  - first:
+      213: 9216037006902316762
+    second: all_Vomfy_NoShadow3_127
+  - first:
+      213: -7674604179693925224
+    second: all_Vomfy_NoShadow3_128
+  - first:
+      213: 234963639122093821
+    second: all_Vomfy_NoShadow3_129
+  - first:
+      213: -6400716172853546775
+    second: all_Vomfy_NoShadow3_130
+  - first:
+      213: -3772113131784155695
+    second: all_Vomfy_NoShadow3_131
+  - first:
+      213: 7939541052269089678
+    second: all_Vomfy_NoShadow3_132
+  - first:
+      213: -897505480150136744
+    second: all_Vomfy_NoShadow3_133
+  - first:
+      213: -5297622381189141996
+    second: all_Vomfy_NoShadow3_134
+  - first:
+      213: -8181040180635747631
+    second: all_Vomfy_NoShadow3_135
+  - first:
+      213: -5665622983034186543
+    second: all_Vomfy_NoShadow3_136
+  - first:
+      213: 1534841449783845530
+    second: all_Vomfy_NoShadow3_137
+  - first:
+      213: 422397889030390307
+    second: all_Vomfy_NoShadow3_138
+  - first:
+      213: -2871245787610264328
+    second: all_Vomfy_NoShadow3_139
+  - first:
+      213: -3684716540737174086
+    second: all_Vomfy_NoShadow3_140
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_0
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 487
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6d26454512f35050800000000000000
+      internalID: 5788236119271681389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_1
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 487
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb28a2b375962a100800000000000000
+      internalID: 117772363640767166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_2
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 487
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b39fc822042008b50800000000000000
+      internalID: 6593272328951232827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_3
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 479
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f309388cd8d5a9ce0800000000000000
+      internalID: -1397701870809280449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_4
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 479
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1013374f7146c6b90800000000000000
+      internalID: -7247307646297755391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_5
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 479
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20a443f3849d81f90800000000000000
+      internalID: -6982592317916689918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_6
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 479
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a20134c74d8342a0800000000000000
+      internalID: -6754399676751871319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_7
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 479
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d1774b63349b53b0800000000000000
+      internalID: -5522657569475694123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_8
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 479
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3650a7bbfa769ecc0800000000000000
+      internalID: -3681297215936395933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_9
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 455
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebac5b6a415bf2660800000000000000
+      internalID: 7363303016074955454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_10
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 455
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa7a3e20004b08680800000000000000
+      internalID: -8754799763466770513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_11
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 455
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e8dc29bbf1612570800000000000000
+      internalID: 8440134910440429795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_12
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 451
+        width: 28
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 124239ca05fae2750800000000000000
+      internalID: 6282151291255989281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_13
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 450
+        width: 28
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c87c28ebe5ae1360800000000000000
+      internalID: 7142328491687311560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_14
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 452
+        width: 28
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b49a37d48ef194d20800000000000000
+      internalID: 3263174487598934347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_15
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 452
+        width: 28
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56fb9459bd8aa6170800000000000000
+      internalID: 8172530134873128805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_16
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 449
+        width: 28
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e438d2a7ec69cad0800000000000000
+      internalID: -2681492360997096222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_17
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 450
+        width: 28
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89f5c977a37d67630800000000000000
+      internalID: 3924560771414777752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_18
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 423
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e01965a1e26ef990800000000000000
+      internalID: -7350328820539780889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_19
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 423
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8b20109bbc853400800000000000000
+      internalID: 303303287121128333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_20
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 423
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 861ce08127c90e810800000000000000
+      internalID: 1792604665537282408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_21
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 423
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7a02305497aca840800000000000000
+      internalID: 5236744722167499390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_22
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 423
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44f1cd9af1c0cfb80800000000000000
+      internalID: -8359793478173188284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_23
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 423
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c693893a1b21056b0800000000000000
+      internalID: -5309723406506641044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_24
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 423
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2d979b15814e46c0800000000000000
+      internalID: -4157313366067012309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_25
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 423
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95ad528228faa4d80800000000000000
+      internalID: -8265601192530945447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_26
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 423
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b4e6fe79a0258d90800000000000000
+      internalID: -7096229725500676937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_27
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 391
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fded1ca7af93f5c70800000000000000
+      internalID: 8961945531454709471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_28
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 391
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24c9b20225ee49530800000000000000
+      internalID: 3860972817057815618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_29
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 391
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b86f1631ded559d50800000000000000
+      internalID: 6743399289871005323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_30
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 391
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8914a84c9cffd88b0800000000000000
+      internalID: -5148177556963704424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_31
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 395
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 463f077241e5bff20800000000000000
+      internalID: 3457460579591058276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_32
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 391
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20520eb3117cf2080800000000000000
+      internalID: -9209923836116458238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_33
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 383
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad48bff7c36828310800000000000000
+      internalID: 1405833628096365786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_34
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 383
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa1fecd5f857f1ca0800000000000000
+      internalID: -6043982916293299798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_35
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 383
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4e59bf38fddf5660800000000000000
+      internalID: 7376858772946902605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_36
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 383
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfc7be25772bf70b0800000000000000
+      internalID: -5728663975429964548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_37
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 383
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 610434bfed0d77f70800000000000000
+      internalID: 9185039621162221590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_38
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 383
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4eb82ef6fc2cb04a0800000000000000
+      internalID: -6625988230554416156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_39
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 359
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daee094461898d4c0800000000000000
+      internalID: -4262489825899123027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_40
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 359
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7407b279ba719cae0800000000000000
+      internalID: -1528664572772519865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_41
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 359
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1d5345a809b0a410800000000000000
+      internalID: 1486391323815795996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_42
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 359
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d870c38865b5cbe10800000000000000
+      internalID: 2214745543970391949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_43
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 363
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e789db6b0aa684d0800000000000000
+      internalID: -3132629524758820895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_44
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 359
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80fbb3dd4ae1cb5b0800000000000000
+      internalID: -5351368563787841784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_45
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 353
+        width: 28
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 539d9b25d26e699d0800000000000000
+      internalID: -2767771838636762827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_46
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 354
+        width: 28
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c41118a798110e870800000000000000
+      internalID: 8709980961498009932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_47
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 353
+        width: 28
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b49fe4deac91172e0800000000000000
+      internalID: -2129892789414069941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_48
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 353
+        width: 28
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 207bef80f1a6e9430800000000000000
+      internalID: 3791584617819977474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_49
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 354
+        width: 28
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be08d523cdf021e20800000000000000
+      internalID: 3319733313737687275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_50
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 354
+        width: 28
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df6e01e1bfc428660800000000000000
+      internalID: 7386550980265961213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_51
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 327
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cad7cf36bf950f00800000000000000
+      internalID: 1082446890555398848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_52
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 327
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4503a81ecd03410b0800000000000000
+      internalID: -5758924298265153452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_53
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 327
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10f395c716e13f380800000000000000
+      internalID: -8938767431353417983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_54
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 327
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01698490e5379cd30800000000000000
+      internalID: 4452216554352317968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_55
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 331
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2167d9b5b6d2308f0800000000000000
+      internalID: -575566388251494894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_56
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 327
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e342f7ffb571eeb0800000000000000
+      internalID: -4692339869384293407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_57
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 327
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f6f5f8dfa7f015e0800000000000000
+      internalID: -1940779104765348103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_58
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 327
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da62dbef66d94fd50800000000000000
+      internalID: 6770209205530732205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_59
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 327
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b4dbd7882057a270800000000000000
+      internalID: 8261660176442709172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_60
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 327
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec5ef25223638c0c0800000000000000
+      internalID: -4555331434085095986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_61
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 327
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6d80f8ad79234660800000000000000
+      internalID: 7368779034990251373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_62
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 327
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18a2dbf335a6fcd20800000000000000
+      internalID: 3300973957670054529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_63
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 297
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bdbe40928d169980800000000000000
+      internalID: -8532599997402792528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_64
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 297
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cef1b9ae088e9e400800000000000000
+      internalID: 354069686114787308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_65
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 297
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d7fa9b1e07e5fbd0800000000000000
+      internalID: -2596915562330523687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_66
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 297
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca6550dfce85121b0800000000000000
+      internalID: -5683163479884343636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_67
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 297
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 524943009017df550800000000000000
+      internalID: 6196232945803760677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_68
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 290
+        width: 15
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2ab5c41fc6b5f5d0800000000000000
+      internalID: -3029314173813802451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_69
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 290
+        width: 16
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 875b2392b29fdfc10800000000000000
+      internalID: 2089099765939877240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_70
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 290
+        width: 15
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b3601352ce9397a0800000000000000
+      internalID: -6371574490344692810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_71
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 291
+        width: 16
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a1fd879c34bcf8e0800000000000000
+      internalID: -1658252390445485663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_72
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 291
+        width: 15
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75e63a50dbb97db90800000000000000
+      internalID: -7217128641692209577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_73
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 289
+        width: 17
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2a65bf898dc479c0800000000000000
+      internalID: -3930290584082355670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_74
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 263
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3c80103005387810800000000000000
+      internalID: 1763217529038212157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_75
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 263
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9398aa08a9af9dd0800000000000000
+      internalID: -2477074730832063587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_76
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 263
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dec6de9383a89bc0800000000000000
+      internalID: -3776088501849239855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_77
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 263
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fae10f7f4b7dab910800000000000000
+      internalID: 1854031368870174383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_78
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 263
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 214557b4223d0f260800000000000000
+      internalID: 7129430354375824402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_79
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 259
+        width: 31
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bca35640714933f0800000000000000
+      internalID: -920632698348524364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_80
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 258
+        width: 31
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac98c7cdc3a4ffaa0800000000000000
+      internalID: -6125095342942942774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_81
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 259
+        width: 31
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b81ce80e3062a12f0800000000000000
+      internalID: -1001446169042304629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_82
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 258
+        width: 30
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82de6d3c8b1069df0800000000000000
+      internalID: -173949642535932632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_83
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 258
+        width: 30
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76e22cb420e3f17d0800000000000000
+      internalID: -2945567451695141273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_84
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 257
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e072fa888b569fe0800000000000000
+      internalID: -1182657210133352223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_85
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 231
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36f758be813c80550800000000000000
+      internalID: 6127361804835585891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_86
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 231
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b3034617b8967490800000000000000
+      internalID: -7748838196724431949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_87
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 231
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47a68685fba64fa50800000000000000
+      internalID: 6553980727785450100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_88
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 231
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c26407909b5d84e0800000000000000
+      internalID: -1977823984778714429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_89
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 231
+        width: 25
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a45efe883ec987690800000000000000
+      internalID: -7604155469746150070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_90
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 223
+        width: 15
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3153b57eef29f830800000000000000
+      internalID: 4105365236548325690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_91
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 223
+        width: 16
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1edc7f3663f0e9d00800000000000000
+      internalID: 981238495093181921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_92
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 223
+        width: 15
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 720d386bd34325050800000000000000
+      internalID: 5787745910784249895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_93
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 223
+        width: 16
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c687095aed1ce43f0800000000000000
+      internalID: -914580512305022868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_94
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 223
+        width: 15
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb63e7175e5ed6fe0800000000000000
+      internalID: -1194045552568944961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_95
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 223
+        width: 17
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 479d9539f14b3b490800000000000000
+      internalID: -7731638087555884684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_96
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 201
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 806aeb67d8ef0c440800000000000000
+      internalID: 4954239473643595272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_97
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 201
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 112defc517c66a9a0800000000000000
+      internalID: -6222166601018453487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_98
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 201
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dca514292ebd8ca0800000000000000
+      internalID: -6012940843561407274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_99
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 201
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85e1279d06db27770800000000000000
+      internalID: 8607150061521083992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_100
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 201
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2993dd35ef3149e60800000000000000
+      internalID: 7968015623774878098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_101
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 201
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97cb2f85318dce490800000000000000
+      internalID: -7715554483984221063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_102
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 167
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5537eb8216afbfc20800000000000000
+      internalID: 3241459652025545557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_103
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 167
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a527c2bacc63d9040800000000000000
+      internalID: 4655937842444005978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_104
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 167
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 563eaa72b7a33d600800000000000000
+      internalID: 491801084934415205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_105
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 167
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd5ba8018f4c940d0800000000000000
+      internalID: -3438000270812203557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_106
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 167
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ec5b471c9ede00e0800000000000000
+      internalID: -2301657597552665369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_107
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 167
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b604bae8d1f660280800000000000000
+      internalID: -9077445826180333461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_108
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 135
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 221929a2c64169930800000000000000
+      internalID: 4149526561471762722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_109
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 135
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d20af54f793fb0880800000000000000
+      internalID: -8643547225842016211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_110
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 135
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf8db5f6006a8caa0800000000000000
+      internalID: -6140475571121170181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_111
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 135
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b329a4e71767f64d0800000000000000
+      internalID: -3139160185431748037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_112
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 135
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76138e638fef18950800000000000000
+      internalID: 6449716483397792103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_113
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 135
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e4310e25dfb0a7e0800000000000000
+      internalID: -1756192932353723166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_114
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 103
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f20d18e24bb814d0800000000000000
+      internalID: -3163572842191322384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_115
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 106
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f9fbc254897df280800000000000000
+      internalID: -9007910070439380491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_116
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 112
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6585d74e90fb44f00800000000000000
+      internalID: 1100214258194274390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_117
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 105
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 062ddb4def84a0600800000000000000
+      internalID: 435240573322777184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_118
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 113
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d2a2c68a3363c410800000000000000
+      internalID: 1496148604237292245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_119
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 103
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37ca4cc0ae565def0800000000000000
+      internalID: -84048962125517709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_120
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 103
+        width: 25
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6d13ada223cf41e0800000000000000
+      internalID: -2211334338306171539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_121
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 103
+        width: 24
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f6d6b37238d4a4e0800000000000000
+      internalID: -1971213025680107783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_122
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 103
+        width: 26
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 406aa274b355c63b0800000000000000
+      internalID: -5517941730350291452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_123
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 71
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25a9ea392d3af67a0800000000000000
+      internalID: -6381702022144550318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_124
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 75
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 993c2849f37fb7bc0800000000000000
+      internalID: -3784159209428171879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_125
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 82
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 876f7e9b4129e6ee0800000000000000
+      internalID: -1265913827528542600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_126
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 73
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 275ae129f7a49dd90800000000000000
+      internalID: -7072539828035869326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_127
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 79
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ade444144d0f5ef70800000000000000
+      internalID: 9216037006902316762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_128
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 71
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89c8d9d09245e7590800000000000000
+      internalID: -7674604179693925224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_129
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 71
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df661055f22c24300800000000000000
+      internalID: 234963639122093821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_130
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 71
+        width: 25
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e077f0ad861c27a0800000000000000
+      internalID: -6400716172853546775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_131
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 71
+        width: 27
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dd4b679713c6abc0800000000000000
+      internalID: -3772113131784155695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_132
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 39
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e835124858aee2e60800000000000000
+      internalID: 7939541052269089678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_133
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 42
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8584faf558b6b83f0800000000000000
+      internalID: -897505480150136744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_134
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 49
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41aef0723801b76b0800000000000000
+      internalID: -5297622381189141996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_135
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 41
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1da320cfc4b177e80800000000000000
+      internalID: -8181040180635747631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_136
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 48
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d455f82ae9af51b0800000000000000
+      internalID: -5665622983034186543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_137
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 39
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9269e8aa2adc4510800000000000000
+      internalID: 1534841449783845530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_138
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 39
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 322088164a8acd500800000000000000
+      internalID: 422397889030390307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_139
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 39
+        width: 23
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fc47ae2b294728d0800000000000000
+      internalID: -2871245787610264328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: all_Vomfy_NoShadow3_140
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 39
+        width: 27
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab5ca5324d14ddcc0800000000000000
+      internalID: -3684716540737174086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      all_Vomfy_NoShadow3_0: 5788236119271681389
+      all_Vomfy_NoShadow3_1: 117772363640767166
+      all_Vomfy_NoShadow3_10: -8754799763466770513
+      all_Vomfy_NoShadow3_100: 7968015623774878098
+      all_Vomfy_NoShadow3_101: -7715554483984221063
+      all_Vomfy_NoShadow3_102: 3241459652025545557
+      all_Vomfy_NoShadow3_103: 4655937842444005978
+      all_Vomfy_NoShadow3_104: 491801084934415205
+      all_Vomfy_NoShadow3_105: -3438000270812203557
+      all_Vomfy_NoShadow3_106: -2301657597552665369
+      all_Vomfy_NoShadow3_107: -9077445826180333461
+      all_Vomfy_NoShadow3_108: 4149526561471762722
+      all_Vomfy_NoShadow3_109: -8643547225842016211
+      all_Vomfy_NoShadow3_11: 8440134910440429795
+      all_Vomfy_NoShadow3_110: -6140475571121170181
+      all_Vomfy_NoShadow3_111: -3139160185431748037
+      all_Vomfy_NoShadow3_112: 6449716483397792103
+      all_Vomfy_NoShadow3_113: -1756192932353723166
+      all_Vomfy_NoShadow3_114: -3163572842191322384
+      all_Vomfy_NoShadow3_115: -9007910070439380491
+      all_Vomfy_NoShadow3_116: 1100214258194274390
+      all_Vomfy_NoShadow3_117: 435240573322777184
+      all_Vomfy_NoShadow3_118: 1496148604237292245
+      all_Vomfy_NoShadow3_119: -84048962125517709
+      all_Vomfy_NoShadow3_12: 6282151291255989281
+      all_Vomfy_NoShadow3_120: -2211334338306171539
+      all_Vomfy_NoShadow3_121: -1971213025680107783
+      all_Vomfy_NoShadow3_122: -5517941730350291452
+      all_Vomfy_NoShadow3_123: -6381702022144550318
+      all_Vomfy_NoShadow3_124: -3784159209428171879
+      all_Vomfy_NoShadow3_125: -1265913827528542600
+      all_Vomfy_NoShadow3_126: -7072539828035869326
+      all_Vomfy_NoShadow3_127: 9216037006902316762
+      all_Vomfy_NoShadow3_128: -7674604179693925224
+      all_Vomfy_NoShadow3_129: 234963639122093821
+      all_Vomfy_NoShadow3_13: 7142328491687311560
+      all_Vomfy_NoShadow3_130: -6400716172853546775
+      all_Vomfy_NoShadow3_131: -3772113131784155695
+      all_Vomfy_NoShadow3_132: 7939541052269089678
+      all_Vomfy_NoShadow3_133: -897505480150136744
+      all_Vomfy_NoShadow3_134: -5297622381189141996
+      all_Vomfy_NoShadow3_135: -8181040180635747631
+      all_Vomfy_NoShadow3_136: -5665622983034186543
+      all_Vomfy_NoShadow3_137: 1534841449783845530
+      all_Vomfy_NoShadow3_138: 422397889030390307
+      all_Vomfy_NoShadow3_139: -2871245787610264328
+      all_Vomfy_NoShadow3_14: 3263174487598934347
+      all_Vomfy_NoShadow3_140: -3684716540737174086
+      all_Vomfy_NoShadow3_15: 8172530134873128805
+      all_Vomfy_NoShadow3_16: -2681492360997096222
+      all_Vomfy_NoShadow3_17: 3924560771414777752
+      all_Vomfy_NoShadow3_18: -7350328820539780889
+      all_Vomfy_NoShadow3_19: 303303287121128333
+      all_Vomfy_NoShadow3_2: 6593272328951232827
+      all_Vomfy_NoShadow3_20: 1792604665537282408
+      all_Vomfy_NoShadow3_21: 5236744722167499390
+      all_Vomfy_NoShadow3_22: -8359793478173188284
+      all_Vomfy_NoShadow3_23: -5309723406506641044
+      all_Vomfy_NoShadow3_24: -4157313366067012309
+      all_Vomfy_NoShadow3_25: -8265601192530945447
+      all_Vomfy_NoShadow3_26: -7096229725500676937
+      all_Vomfy_NoShadow3_27: 8961945531454709471
+      all_Vomfy_NoShadow3_28: 3860972817057815618
+      all_Vomfy_NoShadow3_29: 6743399289871005323
+      all_Vomfy_NoShadow3_3: -1397701870809280449
+      all_Vomfy_NoShadow3_30: -5148177556963704424
+      all_Vomfy_NoShadow3_31: 3457460579591058276
+      all_Vomfy_NoShadow3_32: -9209923836116458238
+      all_Vomfy_NoShadow3_33: 1405833628096365786
+      all_Vomfy_NoShadow3_34: -6043982916293299798
+      all_Vomfy_NoShadow3_35: 7376858772946902605
+      all_Vomfy_NoShadow3_36: -5728663975429964548
+      all_Vomfy_NoShadow3_37: 9185039621162221590
+      all_Vomfy_NoShadow3_38: -6625988230554416156
+      all_Vomfy_NoShadow3_39: -4262489825899123027
+      all_Vomfy_NoShadow3_4: -7247307646297755391
+      all_Vomfy_NoShadow3_40: -1528664572772519865
+      all_Vomfy_NoShadow3_41: 1486391323815795996
+      all_Vomfy_NoShadow3_42: 2214745543970391949
+      all_Vomfy_NoShadow3_43: -3132629524758820895
+      all_Vomfy_NoShadow3_44: -5351368563787841784
+      all_Vomfy_NoShadow3_45: -2767771838636762827
+      all_Vomfy_NoShadow3_46: 8709980961498009932
+      all_Vomfy_NoShadow3_47: -2129892789414069941
+      all_Vomfy_NoShadow3_48: 3791584617819977474
+      all_Vomfy_NoShadow3_49: 3319733313737687275
+      all_Vomfy_NoShadow3_5: -6982592317916689918
+      all_Vomfy_NoShadow3_50: 7386550980265961213
+      all_Vomfy_NoShadow3_51: 1082446890555398848
+      all_Vomfy_NoShadow3_52: -5758924298265153452
+      all_Vomfy_NoShadow3_53: -8938767431353417983
+      all_Vomfy_NoShadow3_54: 4452216554352317968
+      all_Vomfy_NoShadow3_55: -575566388251494894
+      all_Vomfy_NoShadow3_56: -4692339869384293407
+      all_Vomfy_NoShadow3_57: -1940779104765348103
+      all_Vomfy_NoShadow3_58: 6770209205530732205
+      all_Vomfy_NoShadow3_59: 8261660176442709172
+      all_Vomfy_NoShadow3_6: -6754399676751871319
+      all_Vomfy_NoShadow3_60: -4555331434085095986
+      all_Vomfy_NoShadow3_61: 7368779034990251373
+      all_Vomfy_NoShadow3_62: 3300973957670054529
+      all_Vomfy_NoShadow3_63: -8532599997402792528
+      all_Vomfy_NoShadow3_64: 354069686114787308
+      all_Vomfy_NoShadow3_65: -2596915562330523687
+      all_Vomfy_NoShadow3_66: -5683163479884343636
+      all_Vomfy_NoShadow3_67: 6196232945803760677
+      all_Vomfy_NoShadow3_68: -3029314173813802451
+      all_Vomfy_NoShadow3_69: 2089099765939877240
+      all_Vomfy_NoShadow3_7: -5522657569475694123
+      all_Vomfy_NoShadow3_70: -6371574490344692810
+      all_Vomfy_NoShadow3_71: -1658252390445485663
+      all_Vomfy_NoShadow3_72: -7217128641692209577
+      all_Vomfy_NoShadow3_73: -3930290584082355670
+      all_Vomfy_NoShadow3_74: 1763217529038212157
+      all_Vomfy_NoShadow3_75: -2477074730832063587
+      all_Vomfy_NoShadow3_76: -3776088501849239855
+      all_Vomfy_NoShadow3_77: 1854031368870174383
+      all_Vomfy_NoShadow3_78: 7129430354375824402
+      all_Vomfy_NoShadow3_79: -920632698348524364
+      all_Vomfy_NoShadow3_8: -3681297215936395933
+      all_Vomfy_NoShadow3_80: -6125095342942942774
+      all_Vomfy_NoShadow3_81: -1001446169042304629
+      all_Vomfy_NoShadow3_82: -173949642535932632
+      all_Vomfy_NoShadow3_83: -2945567451695141273
+      all_Vomfy_NoShadow3_84: -1182657210133352223
+      all_Vomfy_NoShadow3_85: 6127361804835585891
+      all_Vomfy_NoShadow3_86: -7748838196724431949
+      all_Vomfy_NoShadow3_87: 6553980727785450100
+      all_Vomfy_NoShadow3_88: -1977823984778714429
+      all_Vomfy_NoShadow3_89: -7604155469746150070
+      all_Vomfy_NoShadow3_9: 7363303016074955454
+      all_Vomfy_NoShadow3_90: 4105365236548325690
+      all_Vomfy_NoShadow3_91: 981238495093181921
+      all_Vomfy_NoShadow3_92: 5787745910784249895
+      all_Vomfy_NoShadow3_93: -914580512305022868
+      all_Vomfy_NoShadow3_94: -1194045552568944961
+      all_Vomfy_NoShadow3_95: -7731638087555884684
+      all_Vomfy_NoShadow3_96: 4954239473643595272
+      all_Vomfy_NoShadow3_97: -6222166601018453487
+      all_Vomfy_NoShadow3_98: -6012940843561407274
+      all_Vomfy_NoShadow3_99: 8607150061521083992
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

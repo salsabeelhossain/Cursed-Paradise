@@ -1,0 +1,3785 @@
+fileFormatVersion: 2
+guid: adf6a6ecd17894ba391ffb5ade6bbb8b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 9212496450064136468
+    second: Vomfy_Right_0
+  - first:
+      213: 3773054290211963205
+    second: Vomfy_Right_1
+  - first:
+      213: -7884037792245991840
+    second: Vomfy_Right_2
+  - first:
+      213: 8429227496484435127
+    second: Vomfy_Right_3
+  - first:
+      213: 3059361628527140717
+    second: Vomfy_Right_4
+  - first:
+      213: 7471571061806727266
+    second: Vomfy_Right_5
+  - first:
+      213: 7865437156832856704
+    second: Vomfy_Right_6
+  - first:
+      213: -7493407277543281620
+    second: Vomfy_Right_7
+  - first:
+      213: -8954657251763578989
+    second: Vomfy_Right_8
+  - first:
+      213: -1589695160820376739
+    second: Vomfy_Right_9
+  - first:
+      213: 3131169822534034924
+    second: Vomfy_Right_10
+  - first:
+      213: 5006494776507340632
+    second: Vomfy_Right_11
+  - first:
+      213: -6971289245804023324
+    second: Vomfy_Right_12
+  - first:
+      213: -1112709874923699916
+    second: Vomfy_Right_13
+  - first:
+      213: 7498390738667347768
+    second: Vomfy_Right_14
+  - first:
+      213: 6262465043029071532
+    second: Vomfy_Right_15
+  - first:
+      213: -7220918336382526994
+    second: Vomfy_Right_16
+  - first:
+      213: -7100229157652056309
+    second: Vomfy_Right_17
+  - first:
+      213: -2771561530441663872
+    second: Vomfy_Right_18
+  - first:
+      213: -4499048823539464673
+    second: Vomfy_Right_19
+  - first:
+      213: -6529677334433924369
+    second: Vomfy_Right_20
+  - first:
+      213: 1006354441617577286
+    second: Vomfy_Right_21
+  - first:
+      213: -6387932249645234389
+    second: Vomfy_Right_22
+  - first:
+      213: 8021209583052571186
+    second: Vomfy_Right_23
+  - first:
+      213: 5421038725348292553
+    second: Vomfy_Right_24
+  - first:
+      213: 6568746892330239340
+    second: Vomfy_Right_25
+  - first:
+      213: 5247068498580876619
+    second: Vomfy_Right_26
+  - first:
+      213: -9001254987286031698
+    second: Vomfy_Right_27
+  - first:
+      213: -1639208810592732451
+    second: Vomfy_Right_28
+  - first:
+      213: -1122304249989013265
+    second: Vomfy_Right_29
+  - first:
+      213: 8234445712799748738
+    second: Vomfy_Right_30
+  - first:
+      213: -4574103919576611863
+    second: Vomfy_Right_31
+  - first:
+      213: -4135157170504650400
+    second: Vomfy_Right_32
+  - first:
+      213: -1242251710873941468
+    second: Vomfy_Right_33
+  - first:
+      213: 5266647536015972009
+    second: Vomfy_Right_34
+  - first:
+      213: -7789813680507530577
+    second: Vomfy_Right_35
+  - first:
+      213: 2370518348126749411
+    second: Vomfy_Right_36
+  - first:
+      213: 5476210222441630482
+    second: Vomfy_Right_37
+  - first:
+      213: -4934535483863655610
+    second: Vomfy_Right_38
+  - first:
+      213: -2942103060556400411
+    second: Vomfy_Right_39
+  - first:
+      213: 5555733367118126605
+    second: Vomfy_Right_40
+  - first:
+      213: 429774006665497571
+    second: Vomfy_Right_41
+  - first:
+      213: 216615348115384913
+    second: Vomfy_Right_42
+  - first:
+      213: -6746466228402354772
+    second: Vomfy_Right_43
+  - first:
+      213: 5621377018252895542
+    second: Vomfy_Right_44
+  - first:
+      213: -2470505391192771599
+    second: Vomfy_Right_45
+  - first:
+      213: 4562278289214542531
+    second: Vomfy_Right_46
+  - first:
+      213: 6823160385238337267
+    second: Vomfy_Right_47
+  - first:
+      213: -8036127891802578425
+    second: Vomfy_Right_48
+  - first:
+      213: 6187572075504065423
+    second: Vomfy_Right_49
+  - first:
+      213: -2445096344342917538
+    second: Vomfy_Right_50
+  - first:
+      213: 1586456012474055467
+    second: Vomfy_Right_51
+  - first:
+      213: -6615998656104729649
+    second: Vomfy_Right_52
+  - first:
+      213: -4284257642743563741
+    second: Vomfy_Right_53
+  - first:
+      213: 8547485446246724098
+    second: Vomfy_Right_54
+  - first:
+      213: -7730518703113768139
+    second: Vomfy_Right_55
+  - first:
+      213: 7510430272541020415
+    second: Vomfy_Right_56
+  - first:
+      213: -1926242275888617802
+    second: Vomfy_Right_57
+  - first:
+      213: 1715743526589121143
+    second: Vomfy_Right_58
+  - first:
+      213: -550394981179119080
+    second: Vomfy_Right_59
+  - first:
+      213: 358095829514973037
+    second: Vomfy_Right_60
+  - first:
+      213: -2806529999964975922
+    second: Vomfy_Right_61
+  - first:
+      213: -3312367381106647432
+    second: Vomfy_Right_62
+  - first:
+      213: -8998846059982368566
+    second: Vomfy_Right_63
+  - first:
+      213: -1058863293345124700
+    second: Vomfy_Right_64
+  - first:
+      213: 968863264534121065
+    second: Vomfy_Right_65
+  - first:
+      213: -1660217691888433177
+    second: Vomfy_Right_66
+  - first:
+      213: -5426471853072261211
+    second: Vomfy_Right_67
+  - first:
+      213: 236890007812452699
+    second: Vomfy_Right_68
+  - first:
+      213: -2612592440061281238
+    second: Vomfy_Right_69
+  - first:
+      213: -4410368935435240746
+    second: Vomfy_Right_70
+  - first:
+      213: 5537162367635511886
+    second: Vomfy_Right_71
+  - first:
+      213: 6089257103324229272
+    second: Vomfy_Right_72
+  - first:
+      213: -6249797486671634388
+    second: Vomfy_Right_73
+  - first:
+      213: 482580562507841490
+    second: Vomfy_Right_74
+  - first:
+      213: -3343956686479633977
+    second: Vomfy_Right_75
+  - first:
+      213: -4000845456872895497
+    second: Vomfy_Right_76
+  - first:
+      213: 4788718135268238732
+    second: Vomfy_Right_77
+  - first:
+      213: 5999805334173406457
+    second: Vomfy_Right_78
+  - first:
+      213: 7358769791006455230
+    second: Vomfy_Right_79
+  - first:
+      213: -2402352150623237133
+    second: Vomfy_Right_80
+  - first:
+      213: 3484375335452297653
+    second: Vomfy_Right_81
+  - first:
+      213: -7010912042448615972
+    second: Vomfy_Right_82
+  - first:
+      213: 2286516831739280188
+    second: Vomfy_Right_83
+  - first:
+      213: 8832268997708430969
+    second: Vomfy_Right_84
+  - first:
+      213: 9035819218314777085
+    second: Vomfy_Right_85
+  - first:
+      213: -7749845659107612435
+    second: Vomfy_Right_86
+  - first:
+      213: -6578945985437754718
+    second: Vomfy_Right_87
+  - first:
+      213: -7337429253933079922
+    second: Vomfy_Right_88
+  - first:
+      213: -7439068248043525484
+    second: Vomfy_Right_89
+  - first:
+      213: 1600783726300301225
+    second: Vomfy_Right_90
+  - first:
+      213: 4764798676521706605
+    second: Vomfy_Right_91
+  - first:
+      213: 2096275627411128403
+    second: Vomfy_Right_92
+  - first:
+      213: 9148792196667989431
+    second: Vomfy_Right_93
+  - first:
+      213: -6459154925147674882
+    second: Vomfy_Right_94
+  - first:
+      213: 2647469077244680146
+    second: Vomfy_Right_95
+  - first:
+      213: 2654524725047824751
+    second: Vomfy_Right_96
+  - first:
+      213: 5203699358591751412
+    second: Vomfy_Right_97
+  - first:
+      213: 7702686162609392657
+    second: Vomfy_Right_98
+  - first:
+      213: -6859872624198156437
+    second: Vomfy_Right_99
+  - first:
+      213: -6721074466410680193
+    second: Vomfy_Right_100
+  - first:
+      213: 7482722174614693277
+    second: Vomfy_Right_101
+  - first:
+      213: -2931821321729622029
+    second: Vomfy_Right_102
+  - first:
+      213: -2951806102182408537
+    second: Vomfy_Right_103
+  - first:
+      213: 125733344012690737
+    second: Vomfy_Right_104
+  - first:
+      213: -263999208250501959
+    second: Vomfy_Right_105
+  - first:
+      213: -7213883818861580055
+    second: Vomfy_Right_106
+  - first:
+      213: 2773733217486343909
+    second: Vomfy_Right_107
+  - first:
+      213: 5440317750072765037
+    second: Vomfy_Right_108
+  - first:
+      213: -5750469946762405332
+    second: Vomfy_Right_109
+  - first:
+      213: 240668424795808381
+    second: Vomfy_Right_110
+  - first:
+      213: 692675081742105788
+    second: Vomfy_Right_111
+  - first:
+      213: 3082889603875063573
+    second: Vomfy_Right_112
+  - first:
+      213: -2810277081810476499
+    second: Vomfy_Right_113
+  - first:
+      213: -2075146909309787170
+    second: Vomfy_Right_114
+  - first:
+      213: 4302205056223533188
+    second: Vomfy_Right_115
+  - first:
+      213: 9098142858120496584
+    second: Vomfy_Right_116
+  - first:
+      213: -4336095261614356768
+    second: Vomfy_Right_117
+  - first:
+      213: -5572714099050560477
+    second: Vomfy_Right_118
+  - first:
+      213: -4717340974806950490
+    second: Vomfy_Right_119
+  - first:
+      213: 202346005424781723
+    second: Vomfy_Right_120
+  - first:
+      213: -5601925737723885611
+    second: Vomfy_Right_121
+  - first:
+      213: 4060496736506350678
+    second: Vomfy_Right_122
+  - first:
+      213: -2964371860214670867
+    second: Vomfy_Right_123
+  - first:
+      213: -4796940950280790566
+    second: Vomfy_Right_124
+  - first:
+      213: 4584597428230394559
+    second: Vomfy_Right_125
+  - first:
+      213: -6031840082637605449
+    second: Vomfy_Right_126
+  - first:
+      213: -3907200720830249444
+    second: Vomfy_Right_127
+  - first:
+      213: -7582118448920403485
+    second: Vomfy_Right_128
+  - first:
+      213: -8719164312586209007
+    second: Vomfy_Right_129
+  - first:
+      213: -8002843137055797011
+    second: Vomfy_Right_130
+  - first:
+      213: 3917672078134330028
+    second: Vomfy_Right_131
+  - first:
+      213: -5619284217942656154
+    second: Vomfy_Right_132
+  - first:
+      213: 7178092423236289912
+    second: Vomfy_Right_133
+  - first:
+      213: 6721312107801376928
+    second: Vomfy_Right_134
+  - first:
+      213: 2819737578842431225
+    second: Vomfy_Right_135
+  - first:
+      213: 5900132176390050918
+    second: Vomfy_Right_136
+  - first:
+      213: -8926445720816539548
+    second: Vomfy_Right_137
+  - first:
+      213: -4553598786357730466
+    second: Vomfy_Right_138
+  - first:
+      213: 2049197611421596550
+    second: Vomfy_Right_139
+  - first:
+      213: -5749933082196824895
+    second: Vomfy_Right_140
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Vomfy_Right_0
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 479
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 419be9026bc59df70800000000000000
+      internalID: 9212496450064136468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_1
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 479
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 541095ee2e49c5430800000000000000
+      internalID: 3773054290211963205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_2
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 479
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0663c6d3665469290800000000000000
+      internalID: -7884037792245991840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_3
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 479
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b4f8e28fb1aaf470800000000000000
+      internalID: 8429227496484435127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_4
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 479
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6f12d32139057a20800000000000000
+      internalID: 3059361628527140717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_5
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 479
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 260041d6b4a50b760800000000000000
+      internalID: 7471571061806727266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_6
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 487
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08a4e28db65a72d60800000000000000
+      internalID: 7865437156832856704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_7
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 487
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2ca4b868c1120890800000000000000
+      internalID: -7493407277543281620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_8
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 487
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 397914f5caaaab380800000000000000
+      internalID: -8954657251763578989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_9
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 450
+        width: 28
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5bd42e7ca440f9e0800000000000000
+      internalID: -1589695160820376739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_10
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 449
+        width: 28
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce5609b2d56247b20800000000000000
+      internalID: 3131169822534034924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_11
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 452
+        width: 28
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85791934974aa7540800000000000000
+      internalID: 5006494776507340632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_12
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 452
+        width: 28
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e1b95dcd51014f90800000000000000
+      internalID: -6971289245804023324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_13
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 450
+        width: 28
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4318a1f934cde80f0800000000000000
+      internalID: -1112709874923699916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_14
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 451
+        width: 28
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83f985d06a2af0860800000000000000
+      internalID: 7498390738667347768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_15
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 455
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca69c04d6ceb8e650800000000000000
+      internalID: 6262465043029071532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_16
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 455
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee990d7f7052acb90800000000000000
+      internalID: -7220918336382526994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_17
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 455
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b073742233be67d90800000000000000
+      internalID: -7100229157652056309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_18
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 423
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08af2e0f87f6989d0800000000000000
+      internalID: -2771561530441663872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_19
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 423
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f168ac59eea2091c0800000000000000
+      internalID: -4499048823539464673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_20
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 423
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fea752f5f0de165a0800000000000000
+      internalID: -6529677334433924369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_21
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 423
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64590c2680a47fd00800000000000000
+      internalID: 1006354441617577286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_22
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 423
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2742a2b6718957a0800000000000000
+      internalID: -6387932249645234389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_23
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 423
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 232ceca1e9f015f60800000000000000
+      internalID: 8021209583052571186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_24
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 423
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c77502bff56b3b40800000000000000
+      internalID: 5421038725348292553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_25
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 423
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c658bc0fe70e82b50800000000000000
+      internalID: 6568746892330239340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_26
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 423
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4d2e02dff451d840800000000000000
+      internalID: 5247068498580876619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_27
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 383
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea25a1e974e151380800000000000000
+      internalID: -9001254987286031698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_28
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 383
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddafdeb854c5049e0800000000000000
+      internalID: -1639208810592732451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_29
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 383
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe06e791b36cc60f0800000000000000
+      internalID: -1122304249989013265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_30
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 383
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 282daa17fb0a64270800000000000000
+      internalID: 8234445712799748738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_31
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 383
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e30ae348b48580c0800000000000000
+      internalID: -4574103919576611863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_32
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 383
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06139a16678fc96c0800000000000000
+      internalID: -4135157170504650400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_33
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 391
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42accb396a2a2cee0800000000000000
+      internalID: -1242251710873941468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_34
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 395
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a61b65b704e61940800000000000000
+      internalID: 5266647536015972009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_35
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 391
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa2ded2dab505e390800000000000000
+      internalID: -7789813680507530577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_36
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 391
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e204a9c0e5c5e020800000000000000
+      internalID: 2370518348126749411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_37
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 391
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21b0fffde286ffb40800000000000000
+      internalID: 5476210222441630482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_38
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 391
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64b1fb82f12058bb0800000000000000
+      internalID: -4934535483863655610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_39
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 354
+        width: 28
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e832f6badc8b27d0800000000000000
+      internalID: -2942103060556400411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_40
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 354
+        width: 28
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0e5cd5df0ee91d40800000000000000
+      internalID: 5555733367118126605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_41
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 353
+        width: 28
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eb4ef89e2dd6f500800000000000000
+      internalID: 429774006665497571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_42
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 353
+        width: 28
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15aa05de282910300800000000000000
+      internalID: 216615348115384913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_43
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 354
+        width: 28
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca588e6a5bcbf52a0800000000000000
+      internalID: -6746466228402354772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_44
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 353
+        width: 28
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63522816d94230e40800000000000000
+      internalID: 5621377018252895542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_45
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 359
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f3744e9f6007bdd0800000000000000
+      internalID: -2470505391192771599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_46
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 363
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c21c1b9ee7705f30800000000000000
+      internalID: 4562278289214542531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_47
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 359
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f606af383cb0be50800000000000000
+      internalID: 6823160385238337267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_48
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 359
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 702af777240f97090800000000000000
+      internalID: -8036127891802578425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_49
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 359
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8bdb8ef40caed550800000000000000
+      internalID: 6187572075504065423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_50
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 359
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5e85d954d5411ed0800000000000000
+      internalID: -2445096344342917538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_51
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 327
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2b7c438659340610800000000000000
+      internalID: 1586456012474055467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_52
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 327
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc37a6c76404f24a0800000000000000
+      internalID: -6615998656104729649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_53
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 327
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32a74067f524b84c0800000000000000
+      internalID: -4284257642743563741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_54
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 327
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2027b521ab4ce9670800000000000000
+      internalID: 8547485446246724098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_55
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 327
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 533f363923ea7b490800000000000000
+      internalID: -7730518703113768139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_56
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 327
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff0d5297a886a3860800000000000000
+      internalID: 7510430272541020415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_57
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 327
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b6a1521bdc9445e0800000000000000
+      internalID: -1926242275888617802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_58
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 331
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7724504a5ab8fc710800000000000000
+      internalID: 1715743526589121143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_59
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 327
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81a29a44eaa9c58f0800000000000000
+      internalID: -550394981179119080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_60
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 327
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6fe9c9724638f400800000000000000
+      internalID: 358095829514973037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_61
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 327
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecc4c9ca5d33d09d0800000000000000
+      internalID: -2806529999964975922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_62
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 327
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87e1c83aa6b1802d0800000000000000
+      internalID: -3312367381106647432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_63
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 289
+        width: 17
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac0d356bf2dad1380800000000000000
+      internalID: -8998846059982368566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_64
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 291
+        width: 15
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4aea67ed1792e41f0800000000000000
+      internalID: -1058863293345124700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_65
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 291
+        width: 16
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96a4b7e7108127d00800000000000000
+      internalID: 968863264534121065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_66
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 290
+        width: 15
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e7cb213ec8b5f8e0800000000000000
+      internalID: -1660217691888433177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_67
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 290
+        width: 16
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5afd8fda99c41b4b0800000000000000
+      internalID: -5426471853072261211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_68
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 290
+        width: 15
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b51308ef43a994300800000000000000
+      internalID: 236890007812452699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_69
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 297
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2cb64394053ebbd0800000000000000
+      internalID: -2612592440061281238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_70
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 297
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6daf6f202d83bc2c0800000000000000
+      internalID: -4410368935435240746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_71
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 297
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4a539216d3f7dc40800000000000000
+      internalID: 5537162367635511886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_72
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 297
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89e2aadb213618450800000000000000
+      internalID: 6089257103324229272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_73
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 297
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c20eec87c424449a0800000000000000
+      internalID: -6249797486671634388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_74
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 257
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dfb9cbf67872b600800000000000000
+      internalID: 482580562507841490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_75
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 258
+        width: 30
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c1d6165c11e791d0800000000000000
+      internalID: -3343956686479633977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_76
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 258
+        width: 30
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fb0bdd11442a78c0800000000000000
+      internalID: -4000845456872895497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_77
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 259
+        width: 31
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c856226b5c1f47240800000000000000
+      internalID: 4788718135268238732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_78
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 258
+        width: 31
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f456e0c927934350800000000000000
+      internalID: 5999805334173406457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_79
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 259
+        width: 31
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb5b0d0f22a9f1660800000000000000
+      internalID: 7358769791006455230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_80
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 263
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fbc4bc727129aed0800000000000000
+      internalID: -2402352150623237133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_81
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 263
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b944c518ecfa5030800000000000000
+      internalID: 3484375335452297653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_82
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 263
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd5875e84ac34be90800000000000000
+      internalID: -7010912042448615972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_83
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 263
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3b75c8a1f65bbf10800000000000000
+      internalID: 2286516831739280188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_84
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 263
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97e3b19abd5829a70800000000000000
+      internalID: 8832268997708430969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_85
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 223
+        width: 17
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df1dc4a84bda56d70800000000000000
+      internalID: 9035819218314777085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_86
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 223
+        width: 15
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de8a9c8fe64037490800000000000000
+      internalID: -7749845659107612435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_87
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 223
+        width: 16
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2aa1085ab73e2b4a0800000000000000
+      internalID: -6578945985437754718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_88
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 223
+        width: 15
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8262ca08f63c2a90800000000000000
+      internalID: -7337429253933079922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_89
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 223
+        width: 16
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49a6a7f97de13c890800000000000000
+      internalID: -7439068248043525484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_90
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 223
+        width: 15
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a70b585150273610800000000000000
+      internalID: 1600783726300301225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_91
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 231
+        width: 25
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d64e35cb627ff1240800000000000000
+      internalID: 4764798676521706605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_92
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 231
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 350462b9397771d10800000000000000
+      internalID: 2096275627411128403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_93
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 231
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bdd24ec70a07fe70800000000000000
+      internalID: 9148792196667989431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_94
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 231
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef6ab5151d87c56a0800000000000000
+      internalID: -6459154925147674882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_95
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 231
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d7100f4913bdb420800000000000000
+      internalID: 2647469077244680146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_96
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 201
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6197f35c24c6d420800000000000000
+      internalID: 2654524725047824751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_97
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 201
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f41aca0ff0473840800000000000000
+      internalID: 5203699358591751412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_98
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 201
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11c46aa114075ea60800000000000000
+      internalID: 7702686162609392657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_99
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 201
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6ffd368136dcc0a0800000000000000
+      internalID: -6859872624198156437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_100
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 201
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f70b4a0f162f9b2a0800000000000000
+      internalID: -6721074466410680193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_101
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 201
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d95e8d23c28f7d760800000000000000
+      internalID: 7482722174614693277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_102
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 167
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ffb3659a041057d0800000000000000
+      internalID: -2931821321729622029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_103
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 167
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ae46994df31907d0800000000000000
+      internalID: -2951806102182408537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_104
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 167
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1356c4a6fc1beb100800000000000000
+      internalID: 125733344012690737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_105
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 167
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b49e3b6e16165cf0800000000000000
+      internalID: -263999208250501959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_106
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 167
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e031d533e223eb90800000000000000
+      internalID: -7213883818861580055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_107
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 167
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ee89f95aa74e7620800000000000000
+      internalID: 2773733217486343909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_108
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 135
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6ae65e6b24ef7b40800000000000000
+      internalID: 5440317750072765037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_109
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 135
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2adaabfc0a3230b0800000000000000
+      internalID: -5750469946762405332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_110
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 135
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d726b9048a6075300800000000000000
+      internalID: 240668424795808381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_111
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 135
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbcb0002150ec9900800000000000000
+      internalID: 692675081742105788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_112
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 135
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 517c7b8c2cf98ca20800000000000000
+      internalID: 3082889603875063573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_113
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 135
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d22e34232e3eff8d0800000000000000
+      internalID: -2810277081810476499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_114
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 103
+        width: 26
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed327dd61e89333e0800000000000000
+      internalID: -2075146909309787170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_115
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 103
+        width: 24
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 488d71f54b084bb30800000000000000
+      internalID: 4302205056223533188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_116
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 103
+        width: 25
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c58706b9b8134e70800000000000000
+      internalID: 9098142858120496584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_117
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 103
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e6c83b455813d3c0800000000000000
+      internalID: -4336095261614356768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_118
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 113
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 324c74b6d0eb9a2b0800000000000000
+      internalID: -5572714099050560477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_119
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 105
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ad9c308063a88eb0800000000000000
+      internalID: -4717340974806950490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_120
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 112
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b99301fae90eec200800000000000000
+      internalID: 202346005424781723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_121
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 106
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d789d8c836f142b0800000000000000
+      internalID: -5601925737723885611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_122
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 103
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65c0817b448c95830800000000000000
+      internalID: 4060496736506350678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_123
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 71
+        width: 27
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de99db1cf7f6cd6d0800000000000000
+      internalID: -2964371860214670867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_124
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 71
+        width: 25
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: add1df9fe97dd6db0800000000000000
+      internalID: -4796940950280790566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_125
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 71
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb297db1213cf9f30800000000000000
+      internalID: 4584597428230394559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_126
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 71
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b53c6427699a4ca0800000000000000
+      internalID: -6031840082637605449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_127
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 79
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1643c845a5d6c9c0800000000000000
+      internalID: -3907200720830249444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_128
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 73
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e1e9274177e6c690800000000000000
+      internalID: -7582118448920403485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_129
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 82
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 119390af04e4ff680800000000000000
+      internalID: -8719164312586209007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_130
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 75
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de0dd96519030f090800000000000000
+      internalID: -8002843137055797011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_131
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 71
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca2c9a39ffd5e5630800000000000000
+      internalID: 3917672078134330028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_132
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 39
+        width: 27
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66bb199a6ca4402b0800000000000000
+      internalID: -5619284217942656154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_133
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 39
+        width: 23
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8750ceb1705bd9360800000000000000
+      internalID: 7178092423236289912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_134
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 39
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a8780240c5e64d50800000000000000
+      internalID: 6721312107801376928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_135
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 39
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fe19ba6368b12720800000000000000
+      internalID: 2819737578842431225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_136
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 48
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 664d49544fa71e150800000000000000
+      internalID: 5900132176390050918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_137
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 41
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 468ace749e4ee1480800000000000000
+      internalID: -8926445720816539548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_138
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 49
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e536f71a70e5ec0c0800000000000000
+      internalID: -4553598786357730466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_139
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 42
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68bfc57de56307c10800000000000000
+      internalID: 2049197611421596550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vomfy_Right_140
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 39
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cc246183522430b0800000000000000
+      internalID: -5749933082196824895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Vomfy_Right_0: 9212496450064136468
+      Vomfy_Right_1: 3773054290211963205
+      Vomfy_Right_10: 3131169822534034924
+      Vomfy_Right_100: -6721074466410680193
+      Vomfy_Right_101: 7482722174614693277
+      Vomfy_Right_102: -2931821321729622029
+      Vomfy_Right_103: -2951806102182408537
+      Vomfy_Right_104: 125733344012690737
+      Vomfy_Right_105: -263999208250501959
+      Vomfy_Right_106: -7213883818861580055
+      Vomfy_Right_107: 2773733217486343909
+      Vomfy_Right_108: 5440317750072765037
+      Vomfy_Right_109: -5750469946762405332
+      Vomfy_Right_11: 5006494776507340632
+      Vomfy_Right_110: 240668424795808381
+      Vomfy_Right_111: 692675081742105788
+      Vomfy_Right_112: 3082889603875063573
+      Vomfy_Right_113: -2810277081810476499
+      Vomfy_Right_114: -2075146909309787170
+      Vomfy_Right_115: 4302205056223533188
+      Vomfy_Right_116: 9098142858120496584
+      Vomfy_Right_117: -4336095261614356768
+      Vomfy_Right_118: -5572714099050560477
+      Vomfy_Right_119: -4717340974806950490
+      Vomfy_Right_12: -6971289245804023324
+      Vomfy_Right_120: 202346005424781723
+      Vomfy_Right_121: -5601925737723885611
+      Vomfy_Right_122: 4060496736506350678
+      Vomfy_Right_123: -2964371860214670867
+      Vomfy_Right_124: -4796940950280790566
+      Vomfy_Right_125: 4584597428230394559
+      Vomfy_Right_126: -6031840082637605449
+      Vomfy_Right_127: -3907200720830249444
+      Vomfy_Right_128: -7582118448920403485
+      Vomfy_Right_129: -8719164312586209007
+      Vomfy_Right_13: -1112709874923699916
+      Vomfy_Right_130: -8002843137055797011
+      Vomfy_Right_131: 3917672078134330028
+      Vomfy_Right_132: -5619284217942656154
+      Vomfy_Right_133: 7178092423236289912
+      Vomfy_Right_134: 6721312107801376928
+      Vomfy_Right_135: 2819737578842431225
+      Vomfy_Right_136: 5900132176390050918
+      Vomfy_Right_137: -8926445720816539548
+      Vomfy_Right_138: -4553598786357730466
+      Vomfy_Right_139: 2049197611421596550
+      Vomfy_Right_14: 7498390738667347768
+      Vomfy_Right_140: -5749933082196824895
+      Vomfy_Right_15: 6262465043029071532
+      Vomfy_Right_16: -7220918336382526994
+      Vomfy_Right_17: -7100229157652056309
+      Vomfy_Right_18: -2771561530441663872
+      Vomfy_Right_19: -4499048823539464673
+      Vomfy_Right_2: -7884037792245991840
+      Vomfy_Right_20: -6529677334433924369
+      Vomfy_Right_21: 1006354441617577286
+      Vomfy_Right_22: -6387932249645234389
+      Vomfy_Right_23: 8021209583052571186
+      Vomfy_Right_24: 5421038725348292553
+      Vomfy_Right_25: 6568746892330239340
+      Vomfy_Right_26: 5247068498580876619
+      Vomfy_Right_27: -9001254987286031698
+      Vomfy_Right_28: -1639208810592732451
+      Vomfy_Right_29: -1122304249989013265
+      Vomfy_Right_3: 8429227496484435127
+      Vomfy_Right_30: 8234445712799748738
+      Vomfy_Right_31: -4574103919576611863
+      Vomfy_Right_32: -4135157170504650400
+      Vomfy_Right_33: -1242251710873941468
+      Vomfy_Right_34: 5266647536015972009
+      Vomfy_Right_35: -7789813680507530577
+      Vomfy_Right_36: 2370518348126749411
+      Vomfy_Right_37: 5476210222441630482
+      Vomfy_Right_38: -4934535483863655610
+      Vomfy_Right_39: -2942103060556400411
+      Vomfy_Right_4: 3059361628527140717
+      Vomfy_Right_40: 5555733367118126605
+      Vomfy_Right_41: 429774006665497571
+      Vomfy_Right_42: 216615348115384913
+      Vomfy_Right_43: -6746466228402354772
+      Vomfy_Right_44: 5621377018252895542
+      Vomfy_Right_45: -2470505391192771599
+      Vomfy_Right_46: 4562278289214542531
+      Vomfy_Right_47: 6823160385238337267
+      Vomfy_Right_48: -8036127891802578425
+      Vomfy_Right_49: 6187572075504065423
+      Vomfy_Right_5: 7471571061806727266
+      Vomfy_Right_50: -2445096344342917538
+      Vomfy_Right_51: 1586456012474055467
+      Vomfy_Right_52: -6615998656104729649
+      Vomfy_Right_53: -4284257642743563741
+      Vomfy_Right_54: 8547485446246724098
+      Vomfy_Right_55: -7730518703113768139
+      Vomfy_Right_56: 7510430272541020415
+      Vomfy_Right_57: -1926242275888617802
+      Vomfy_Right_58: 1715743526589121143
+      Vomfy_Right_59: -550394981179119080
+      Vomfy_Right_6: 7865437156832856704
+      Vomfy_Right_60: 358095829514973037
+      Vomfy_Right_61: -2806529999964975922
+      Vomfy_Right_62: -3312367381106647432
+      Vomfy_Right_63: -8998846059982368566
+      Vomfy_Right_64: -1058863293345124700
+      Vomfy_Right_65: 968863264534121065
+      Vomfy_Right_66: -1660217691888433177
+      Vomfy_Right_67: -5426471853072261211
+      Vomfy_Right_68: 236890007812452699
+      Vomfy_Right_69: -2612592440061281238
+      Vomfy_Right_7: -7493407277543281620
+      Vomfy_Right_70: -4410368935435240746
+      Vomfy_Right_71: 5537162367635511886
+      Vomfy_Right_72: 6089257103324229272
+      Vomfy_Right_73: -6249797486671634388
+      Vomfy_Right_74: 482580562507841490
+      Vomfy_Right_75: -3343956686479633977
+      Vomfy_Right_76: -4000845456872895497
+      Vomfy_Right_77: 4788718135268238732
+      Vomfy_Right_78: 5999805334173406457
+      Vomfy_Right_79: 7358769791006455230
+      Vomfy_Right_8: -8954657251763578989
+      Vomfy_Right_80: -2402352150623237133
+      Vomfy_Right_81: 3484375335452297653
+      Vomfy_Right_82: -7010912042448615972
+      Vomfy_Right_83: 2286516831739280188
+      Vomfy_Right_84: 8832268997708430969
+      Vomfy_Right_85: 9035819218314777085
+      Vomfy_Right_86: -7749845659107612435
+      Vomfy_Right_87: -6578945985437754718
+      Vomfy_Right_88: -7337429253933079922
+      Vomfy_Right_89: -7439068248043525484
+      Vomfy_Right_9: -1589695160820376739
+      Vomfy_Right_90: 1600783726300301225
+      Vomfy_Right_91: 4764798676521706605
+      Vomfy_Right_92: 2096275627411128403
+      Vomfy_Right_93: 9148792196667989431
+      Vomfy_Right_94: -6459154925147674882
+      Vomfy_Right_95: 2647469077244680146
+      Vomfy_Right_96: 2654524725047824751
+      Vomfy_Right_97: 5203699358591751412
+      Vomfy_Right_98: 7702686162609392657
+      Vomfy_Right_99: -6859872624198156437
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
